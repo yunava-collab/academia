@@ -1,3 +1,11 @@
 h1 {
   color: #8B3A3A;
 }
+.mapaweb {
+  display: block;
+  margin: 20px auto;
+  border: 0;
+  border-radius: 8px;
+  width: 85%;
+  height: 50%;
+}
